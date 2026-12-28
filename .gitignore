@@ -1,0 +1,15 @@
+# Dépendances et environnements
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+# Données locales et secrets : ne jamais publier
+backend/data/
+*.db
+.env
+.env.*
+!.env.example
+# Divers
+.DS_Store
+Thumbs.db

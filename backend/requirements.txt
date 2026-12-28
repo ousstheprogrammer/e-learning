@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2
+bcrypt
+PyJWT
+python-multipart
+email-validator
+httpx
+pdfplumber
+python-pptx
+python-docx
+numpy
+scikit-learn
+# PostgreSQL (production) : psycopg[binary] et pgvector
